@@ -1,190 +1,83 @@
-# 📚 Sistema de Livraria - Frontend
+# Sistema Livraria — Front-End
 
-Um aplicativo web moderno e responsivo para gerenciamento e exploração de uma livraria digital. Desenvolvido com React e Vite para uma experiência rápida e intuitiva.
+![Preview do Sistema Livraria](./src/Screenshots/preview.png)
 
-## 🎯 Sobre o Projeto
+Interface web do Sistema Livraria, feita em React com Vite e consumindo a API do [Sistema-Livraria-Back-End](https://github.com/jaime2003santos25-hash/Sistema-Livraria-Back-End). Projeto full stack desenvolvido individualmente por [Jayme Santos](https://github.com/jaime2003santos25-hash).
 
-Sistema de Livraria Frontend é uma aplicação de e-commerce de livros que permite aos usuários:
-- 📖 Navegar pelo catálogo de **9 livros** disponíveis
-- 🏷️ Explorar **4 categorias** principais de livros
-- 🎠 Visualizar carrossel de livros destacados
-- 📧 Entrar em contato com o suporte via **Email** ou **WhatsApp**
-- 💻 Consultar informações da livraria
+## O problema
 
-## 🛠️ Tecnologias Utilizadas
+Dar uma interface simples e usável para explorar o catálogo de uma livraria — página inicial, livros, categorias e contato — consumindo a API REST em vez de depender só de conteúdo fixo na tela.
 
-- **React 19.2.6** - Biblioteca JavaScript para construção de interfaces
-- **Vite 8.0.12** - Build tool moderno e rápido
-- **React Router DOM 7.15.1** - Roteamento SPA
-- **Axios 1.16.1** - Cliente HTTP para requisições
-- **React Icons 5.0.0+** - ✨ Biblioteca de ícones (Feather e Font Awesome)
-- **ESLint 10.3.0** - Linter para qualidade de código
-- **CORS 2.8.6** - Middleware para requisições cross-origin
+## Funcionalidades
 
-## 📁 Estrutura do Projeto
+- Página inicial com carrossel de livros em destaque
+- Catálogo de livros e navegação por categorias
+- Página de contato
+- Navegação entre páginas com React Router
+- Consumo da API com Axios, com a URL configurável por variável de ambiente
 
-```
+## Stack
+
+- React 19
+- Vite 8
+- React Router DOM
+- Axios
+- React Icons
+- ESLint
+
+## Estrutura
+
+```text
 src/
-├── 🔌 Api/
-│   └── Api.js                 # Cliente API com Axios
-├── 🖼️ Assets/
-│   └── Images/                # 6 capas de livros
-├── ⚙️ Components/
-│   ├── Button/
-│   │   ├── Header.jsx         # Cabeçalho com ícones
-│   │   └── Footer.jsx         # Rodapé com contato
-│   └── CarouselBooks/
-│       └── CarouselBooks.jsx  # Carrossel de livros
-├── 💾 Data/
-│   └── livros.js              # 9 livros cadastrados
-├── 📄 Pages/
-│   ├── Home.jsx               # Página inicial
-│   ├── Livros.jsx             # Catálogo (9 livros)
-│   ├── Categoria.jsx          # 4 categorias
-│   ├── Contato.jsx            # Formulário de contato
-│   └── Livros.css             # Estilos
-├── 🔧 Services/
-│   └── livroservice.js        # Serviço de livros
-├── 🛠️ Utils/
-│   ├── folderStructure.js     # Mapeamento de pastas
-│   └── constants.js           # Constantes globais
-├── App.jsx                    # Componente raiz
-└── main.jsx                   # Ponto de entrada
+├── Api/         # cliente HTTP (Axios)
+├── Assets/      # imagens e capas de livros
+├── Components/  # cabeçalho, rodapé e carrossel
+├── Data/        # dados locais de apoio
+├── Pages/       # Home, Livros, Categoria e Contato
+├── Services/    # serviço de livros
+├── Utils/       # constantes e utilidades
+├── App.jsx
+└── main.jsx
 ```
 
-## 📚 Os 9 Livros Disponíveis
+Documentação do processo de construção nos arquivos `ESTRUTURA_PROJETO.md`, `RELATORIO_FINAL.md`, `CHECKLIST_FINAL.md` e `SUMARIO.md`, na raiz do repositório.
 
-| ID | 📖 Título | ✍️ Autor | 💰 Preço | 🏷️ Categoria |
-|----|-----------|---------|---------|--------------|
-| 1 | Clean Code | Robert C. Martin | R$ 89.90 | Programação |
-| 2 | Hábitos Atômicos | James Clear | R$ 59.90 | Desenvolvimento |
-| 3 | O Poder do Hábito | Charles Duhigg | R$ 54.90 | Desenvolvimento |
-| 4 | Anatomia do Ciclismo | Chris Sidwells | R$ 79.90 | Saúde |
-| 5 | Redes de Computadores | Ricardo Souza | R$ 99.90 | Tecnologia |
-| 6 | Java Básico | Denilson Silva | R$ 74.90 | Programação |
-| 7 | POO na Prática | Fernando Lima | R$ 84.90 | Programação |
-| 8 | Banco de Dados MySQL | Carla Mendes | R$ 94.90 | Banco de Dados |
-| 9 | Segurança da Informação | Amanda Rocha | R$ 104.90 | Segurança |
+## Como rodar
 
-## 🎨 Ícones e Emojis
-
-O projeto utiliza ícones visuais em toda a interface para melhor UX:
-
-### Ícones React Icons (Feather)
-```jsx
-FiHome     // Página inicial
-FiBook     // Livros
-FiTag      // Categorias
-FiMail     // Contato
-FiPhone    // Telefone
-FiMapPin   // Localização
-FiLinkedin // LinkedIn
-FiGithub   // GitHub
-```
-
-### Ícones Font Awesome
-```jsx
-FaWhatsapp // WhatsApp
-```
-
-### Emojis Especiais
-```
-📚 - Biblioteca
-🛒 - Comprar
-💰 - Preço
-✍️ - Autor
-🌟 - Destaque
-⭐ - Seleção
-👑 - Premium
-```
-
-## 🚀 Como Usar
-
-### Instalação de Dependências
+Pré-requisitos: Node.js e npm. Para o catálogo vir da API, o [back-end](https://github.com/jaime2003santos25-hash/Sistema-Livraria-Back-End) precisa estar rodando localmente.
 
 ```bash
 npm install
-```
-
-### Desenvolvimento
-
-Para iniciar o servidor de desenvolvimento:
-
-```bash
 npm run dev
 ```
 
-O aplicativo estará disponível em `http://localhost:5173`
+A interface fica disponível em `http://localhost:5173`.
 
-### Build para Produção
+Por padrão, a API é buscada em `http://localhost:8080`. Para apontar para outro endereço, defina a variável de ambiente `VITE_API_URL` antes de subir o front-end.
 
-```bash
-npm run build
-```
-
-Gera arquivos otimizados na pasta `dist/`
-
-### Preview de Produção
+Outros comandos:
 
 ```bash
-npm run preview
+npm run build    # build de produção em dist/
+npm run preview  # pré-visualização do build
+npm run lint     # verificação com ESLint
 ```
 
-Visualiza o build de produção localmente
+> Os deploys antigos deste projeto não estão mais no ar. Rode localmente, junto com o back-end, para ver o sistema completo.
 
-### Linting
+## Autor
 
-Para verificar a qualidade do código:
+Projeto desenvolvido individualmente por [Jayme Santos](https://github.com/jaime2003santos25-hash): interface, navegação e integração com a API.
 
-```bash
-npm run lint
-```
+## Aprendizados
 
-## 📋 Funcionalidades
+Componentização em React, roteamento de SPA, consumo de API com Axios e organização de um projeto front-end em páginas, componentes e serviços.
 
-- ✅ Página inicial com destaques
-- ✅ Catálogo completo de **9 livros**
-- ✅ Categorização de livros
-- ✅ Carrossel de produtos destacados
-- ✅ Página de contato (Email + WhatsApp)
-- ✅ Navegação fluida entre páginas com ícones
-- ✅ Integração com API backend
-- ✅ **Ícones visuais** em toda interface (React Icons)
-- ✅ **Emojis** em títulos e descrições
+## Próximos passos
 
-## 📚 Documentação Adicional
+- Melhorar tratamento de erros e estados de carregamento nas telas que consomem a API
+- Atualizar as screenshots com o sistema rodando localmente
 
-| Documento | Descrição |
-|-----------|-----------|
-| [ESTRUTURA_PROJETO.md](./ESTRUTURA_PROJETO.md) | Documentação completa da estrutura |
-| [SUMARIO.md](./SUMARIO.md) | Sumário executivo do projeto |
-| [GUIA_ICONES.md](./GUIA_ICONES.md) | Guia completo de ícones e emojis |
-| [src/Utils/folderStructure.js](./src/Utils/folderStructure.js) | Mapeamento programático de pastas |
-| [src/Utils/constants.js](./src/Utils/constants.js) | Constantes e ícones globais |
+## Licença
 
-## 📸 Capturas de Tela
-
-Adicione apenas as imagens desejadas em `docs/screenshots/` para que apareçam na descrição do projeto no GitHub.
-
-As imagens dos livros da pasta `src/assets/images/` foram separadas para não entrarem nos commits principais.
-
-## 🔗 Rotas da Aplicação
-
-| Rota | Descrição | Ícone |
-|------|-----------|-------|
-| `/` | Página inicial | 🏠 |
-| `/livros` | Catálogo de livros | 📚 |
-| `/categoria` | Categorias de livros | 🏷️ |
-| `/contato` | Página de contato | 📧 |
-
-## 📝 Notas
-
-- Certifique-se de que o servidor backend está configurado e acessível
-- CORS está configurado para permitir requisições entre domínios
-- O projeto utiliza ESLint para manter a qualidade do código
-- **React Icons** está instalado e pronto para uso
-- Todos os componentes possuem ícones/emojis para melhor UX
-
----
-
-**Desenvolvido com ❤️ usando React e Vite**
+MIT
